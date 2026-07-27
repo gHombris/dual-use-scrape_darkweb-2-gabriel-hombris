@@ -1,0 +1,18 @@
+[
+  {
+    "page": "pagina_1",
+    "emails": [
+      "john.doe@example.com",
+      "support@realestate.nv.gov",
+      "jane_smith@outlook.com"
+    ],
+    "phone_numbers": [
+      "(702) 555-0198",
+      "702-555-0100",
+      "(702) 555-9999"
+    ],
+    "usernames": [
+      "johndoe_nv"
+    ]
+  }
+]
